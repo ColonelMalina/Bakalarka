@@ -1,0 +1,7 @@
+# KiCad
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+.history/
+*.zaloha*

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "bakalarka_lib") (type "KiCad") (uri "${KIPRJMOD}/bakalarka_lib.pretty") (options "") (descr "Vlastni footprinty projektu"))
+)
